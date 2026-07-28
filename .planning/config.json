@@ -1,0 +1,11 @@
+{
+  "project": "Egoista",
+  "workflow": {
+    "autonomous": false,
+    "skip_tests": true,
+    "skip_uat": false,
+    "skip_security": true
+  },
+  "milestone": 1,
+  "features": ["storefront", "brand-identity", "production", "marketing"]
+}

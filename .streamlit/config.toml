@@ -1,0 +1,31 @@
+[theme]
+base = "dark"
+primaryColor = "#D4AF37"
+backgroundColor = "#0A0A0A"
+secondaryBackgroundColor = "#141414"
+textColor = "#E0E0E0"
+linkColor = "#D4AF37"
+borderColor = "#2A2A2A"
+baseRadius = "0px"
+buttonRadius = "0px"
+showWidgetBorder = false
+showSidebarBorder = false
+
+font = "'Montserrat':https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;900&display=swap"
+headingFont = "'Montserrat':https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;900&display=swap"
+baseFontSize = 16
+headingFontSizes = ["48px", "32px", "22px", "18px", "16px", "14px"]
+headingFontWeights = [900, 700, 600, 600, 500, 500]
+
+redColor = "#FF4444"
+orangeColor = "#D4AF37"
+greenColor = "#4CAF50"
+grayColor = "#666666"
+
+chartCategoricalColors = ["#D4AF37", "#E0E0E0", "#2A2A2A", "#666666", "#141414"]
+
+[theme.sidebar]
+backgroundColor = "#0A0A0A"
+secondaryBackgroundColor = "#141414"
+textColor = "#E0E0E0"
+borderColor = "#2A2A2A"
